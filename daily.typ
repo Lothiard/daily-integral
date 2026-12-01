@@ -64,7 +64,7 @@ $
 $
   (5e^(arcsin(cos(2x))))' = 5e^(arcsin(cos(2x))) (-sin(x)/(sqrt(1 - cos^2(2x))))\
   f'(pi/12) = 5e^(pi/3)(-((sqrt(6) - sqrt(2))/(4))/(sqrt(1 - 3/4)))\
-  "well i guess i fucked up"
+  "valami nem jo"
 $
 
 == integral
@@ -230,9 +230,6 @@ $
   integral_0^1 (2x^3 - 3x^2 - x + 1)^(1/3) dif x = [((2x^3 - 3x^2 - x + 1)^(4/3))/(4/3)]_0^1 = -3/4 + 3/4 = 0
 $
 
-== limit
-$$
-
 #pagebreak()
 = 2026 7th April
 == derivative
@@ -362,7 +359,7 @@ $
 
 #pagebreak()
 = 2026 10th April
-shit i forgor xdd
+ma veletlen elmaradt
 
 #pagebreak()
 = 2026 11th April
@@ -449,7 +446,7 @@ $
   3/2 I = 1/2e^u (sin(u) - cos(u)),\
   I = 1/3 e^u (sin(u) - cos(u)),\
   [1/3 e^u (sin(u) - cos(u))]_0^pi = 1/3 e^pi - 1/3,\
-  "guess fucking what turns out fucking " 2 sin(x) + cos(x) " is not " sin(2x) " fuck"
+  "na hat arra kellett rajojjek hogy" 2 sin(x) + cos(x) " az nem " sin(2x) ". ez igen"
 $
 
 #pagebreak()
@@ -681,7 +678,7 @@ $integral_1^2 (2x^2 (x + 1) - 3)/(x(x^3 + 2x^2 + 5x + 3)) dif x$
 $
   (dif)/(dif x)(x^4 + 2x^3 + 5x^2 + 3x) = 4x^3 + 6x^2 + 10 x + 3\
   integral_1^2 (2x^3 + 2x^2 - 3)/(x^4 + 2x^3 + 5x^2 + 3x) dif x = integral_1^2 ((4x^3 + 6x^2 + 10 x + 3) - 2x^3 - 4x^2 - 10x - 6)/(x^4 + 2x^3 + 5x^2 + 3x) dif x,\
-  "what a bullshit question wow"\
+  "micsoda feladat"\
   integral_1^2 (2x^3 + 2x^2 - 3)/(x^4 + 2x^3 + 5x^2 + 3x) dif x = integral_1^2 (2x + 2 - 3/x^2)/(x^2 + 2x + 5 + 3/x)\
   (dif)/(dif x)(x^2 + 2x + 5 + 3/x) = 2x + 2 + (x-3)/(x^2) = 2x + 2 - 3/x^2\
   integral_1^2 ((dif)/(dif x)(x^2 + 2x + 5 + 3/x))/(x^2 + 2x + 5 + 3/x) = [ln abs(x^2 + 2x + 5 + 3/x)]_1^2 = ln(29/2) - ln(11) = ln((29)/(22))
@@ -759,7 +756,7 @@ $
 Let $f(x) = x^2 - 3x + 2$ with domain $[1.5, oo)$, find $[f^(-1)]'(3)$
 $
   y = x^2 - 3x + 2,\
-  y - 2 = x(x - 3) ==> " not doing ts"\
+  y - 2 = x(x - 3) ==> "ezt nem csinalom"\
   [f^(-1)(y)] = 1/(f'(x)),\
   x^2 - 3x + 2 = 3 ==> x^2 - 3x - 1 = 0,\
   x = (3 plus.minus sqrt(13))/2 = (3 plus sqrt(13))/2,\
@@ -774,7 +771,7 @@ Let $f(x) = sin(x) + cos(x) + tan(x) + cot(x) + sec(x) + csc(x)$, find the minim
 $
   (f(x))^2 = (sin(x) + cos(x) + tan(x) + cot(x) + sec(x) + csc(x))^2,\
   [(f(x))^2]' = 2(sin(x) + cos(x) + tan(x) + cot(x) + sec(x) + csc(x))\ (cos(x) - sin(x) + sec^2(x) - csc^2(x) + (sec(x) tan(x) -(csc(x) cot(x)))\
-  "akkor a kurva anyadat azt"\
+  "zsakutca"\
   f(x) = sin(x) + cos(x) + sin(x)/cos(x) + cos(x)/sin(x) + 1/cos(x) + 1/sin(x) =\
   = (sin(x) + cos(x)) + underbrace((sin^2(x) + cos^2(x))/(cos(x)sin(x)), 1/(cos(x)sin(x))) + (sin(x) + cos(x))/(cos(x)sin(x)),\
   u = sin(x) + cos(x), "   " u^2 = sin^2(x) + cos^2(x) + 2sin(x)cos(x) = 1 + 2sin(x)cos(x),\ (u^2 - 1)/2 = sin(x)cos(x),\
@@ -1155,10 +1152,573 @@ $
 = 2026 29th April
 == derivative
 === easy
+Let $f(x) = sin(2x)e^(2x)$, find $f'(3)$
+$
+  f'(x) = 2cos(2x)e^(2x) + 2sin(2x)e^(2x) = 2e^(2x)(cos(2x) + sin(2x))\
+  f'(3) = 2e^(6)(cos(6) + sin(6))
+$
 
 === medium
+Let $f(x) = x + x^2 - x^3/6 - x^4/6 + x^5/120 + dots$, find $f'(6)$
+$
+  f(x) = sin(x) + x sin(x)\
+  f'(x) = cos(x) + sin(x) + x cos(x)
+$
+
+== integral
+=== beginner
+$integral_0^1 (2x arctan(x^2))/(1 + x^4) dif x$
+$
+  u = x^2, "   " (dif u)/(dif x) = 2x, "   " dif x = 1/(2x) dif u\
+  integral_0^1 (arctan(u))/(1 + u^2) dif u = 1/2[arctan^2(u)]_0^1 = 1/2 arctan^2(1)
+$
+
+=== easy
+$integral_0^((3pi)/4) (sin(x/2))/(cos(x/3)) dif x$
+$
+  x = 6u, "   " dif x = 6 dif u, "   " x = 0 ==> u = 0, "   " x = (3pi)/4 ==> u = pi/8\
+  integral_0^((3pi)/4) sin(x/2)/cos(x/3) dif x = 6 integral_0^(pi/8) sin(3u)/cos(2u) dif u = 6 integral_0^(pi/8) (sin(u)(2cos(2u) + 1))/cos(2u) dif u\
+  = 12 integral_0^(pi/8) sin(u) dif u + 6 integral_0^(pi/8) sin(u)/cos(2u) dif u = 12 integral_0^(pi/8) sin(u) dif u + 6 integral_0^(pi/8) sin(u)/(2cos^2(u) - 1) dif u\
+  = [-12cos(u) + (3sqrt(2))/2 ln abs((1 + sqrt(2)cos(u))/(1 - sqrt(2)cos(u)))]_0^(pi/8)\
+  = 12 - 12cos(pi/8) + (3sqrt(2))/4 ln(2) + 3sqrt(2) ln((1 + sqrt(2)cos(pi/8))/(1 + sqrt(2)))
+$
+
+
+#pagebreak()
+= 2026 30th April
+== derivative
+=== easy
+Let $f(x) = (5x - sin(x))/(4x e^(2x))$, find $f'(1)$
+$
+  f'(x) = ((5 - cos(x))4x e^(2x) - (5x - sin(x))(4 e^(2x) + 8x e^(2x)))/(16x^2 e^(4x)) = ((5 - cos(x))4x e^(2x) - (5x - sin(x))4e^(2x)(1 + 2x))/(16 x^2 e^(4x))\
+  f'(1) = ((5 - cos(1))4e^2 - (5 - sin(1))4e^2(3))/(16 e^4) = (4e^2(5 - cos(1) - 15 + 3sin(1)))/(16 e^4) =\
+  = (-10 - cos(1) + 3sin(1))/(4e^2)
+$
+
+=== medium
+Let $f(x) = (x^x)^(ln(x))$, find $f'(e)$
+$
+  y = x^(x ln(x))\
+  ln(y) = ln(x^(x ln(x))) = x ln(x) ln(x) = x ln^2(x)\
+  y'/y = (ln(x))^2 + 2ln(x)\
+  y'/y = (ln(e))^2 + 2ln(e) = 1 + 2 = 3\
+  y = e^e, "   " y' = 3y ==> 3e^e
+$
+
+== integral
+=== beginner
+$integral_0^(pi/2) cos^2(x) cos(2x) dif x$
+$
+  integral_0^(pi/2) (1 + cos(2x))/2 dot cos(2x) dif x = 1/2 integral_0^(pi/2) cos(2x) + cos^2(2x) dif x = 1/2 [1/2 sin(2x)]_0^(pi/2) + 1/4[x + 1/4 sin(4x)]_0^(pi/2) =\ = 1/2(0 - 0) + 1/4(pi/2 - 0) = pi/8
+$
+
+=== easy
+$integral_(-oo)^0 e^x sec(e^x) tan(e^x) dif x$
+$
+  u = e^x, "   " (dif u)/(dif x) = e^x, "   " dif x = 1/e^x dif u\
+  lim_(t arrow 0) integral_t^1 sec(u)tan(u) dif u = lim_(t arrow 0) [sec(u)]_t^1 = sec(1) - 1
+$
+
+#pagebreak()
+= 2026 1st May
+== derivative
+=== easy
+Let $f(x) = x^2 + (5x)(f''(1)) - 6(f'(2))$, find $f(67)$
+$
+  A = f'(2), " " B = f''(1)\
+  f(x) = x^2 + 5x B - 6A, "  " f'(x) = 2x + 5B, "  " f''(x) = 2\
+  f(67) = 67^2 + (5 dot 67)(2) - (6)(14) = 4489 + 670 - 84 = 5075
+$
+
+=== medium
+Let $f(x) = integral_0^(x arctan(x)) (e^((t - cos(t))))/(1 + t^(2023)) dif t$, find the minimum value of $f(x)$
+$
+  u(x) = x arctan(x) ==> u'(x) = arctan(x) + x/(1 + x^2)\
+  f'(x) = ((e^((u(x) - cos(u(x)))))/(1 + (u(x))^(2023)))underbrace((arctan(x) + x/(1 + x^2)), x = 0 ==> f'(x) = 0)\
+  f(0) = integral_0^0 (e^((t - cos(t))))/(1 + t^(2023)) dif t = 0
+$
+
+== integral
+=== beginner
+$integral_0^(pi/3) sin^2(x) tan(x) dif x$
+$
+  integral_0^(pi/3) (1 - cos^2(x)) tan(x) dif x = integral_0^(pi/3) tan(x) - sin(x) cos(x) dif x = [ln(sec(x)) + 1/2cos^2(x)]_0^(pi/3) =\ = ln(2) + 1/8 - 1/2 = ln(2) -3/8
+$
+
+=== easy
+$integral_0^(pi/2) (tan(x))/(tan(x) + cot(x)) dif x$
+$
+  I = integral_0^(pi/2) tan(x)/(tan(x) + cot(x)) dif x\
+  I = integral_0^(pi/2) tan(pi/2 - x)/(tan(pi/2 - x) + cot(pi/2 - x)) dif x = integral_0^(pi/2) cot(x)/(cot(x) + tan(x)) dif x\
+  I + I = integral_0^(pi/2) tan(x)/(tan(x) + cot(x)) dif x + integral_0^(pi/2) cot(x)/(cot(x) + tan(x)) dif x\
+  2I = integral_0^(pi/2) (tan(x) + cot(x))/(tan(x) + cot(x)) dif x = integral_0^(pi/2) 1 dif x = [x]_0^(pi/2) = pi/2\
+  I = pi/4
+$
+
+#pagebreak()
+= 2026 2nd May
+== derivative
+=== easy
+Let $f(x) = e^(2x) sqrt(cosh(x)) + cos(x) dif x$, find $f'(0)$
+$
+  f'(x) = 2e^(2x)sqrt(cosh(x)) + e^(2x) (sinh(x))/(sqrt(cosh(x))) - sin(x) = e^(2x)(2 sqrt(cosh(x)) + (sinh(x))/(sqrt(cosh(x)))) - sin(x)\
+  f'(0) = 2 sqrt(1) + 0 - 0 = 2
+$
+
+=== medium
+Find the value of $(dif y)/(dif x)$ at $x = e$ for the curve defined by $x^y = e^(x - y)$
+$
+  ln(x^y) = ln(e^(x - y))\
+  y ln(x) = (x - y)ln(e)\
+  x = y ln(x) + y\
+  x = y(ln(x) + 1)\
+  y = x/(ln(x) + 1)\
+  y' = (ln(x) + 1 - x(1/x))/((ln(x) + 1)^2) = (ln(x))/((ln(x) + 1)^2)\
+  x = e ==> (1)/((1 + 1)^2) = 1/4
+$
+
+== integral
+=== beginner
+$integral_0^1 x^2/(x^6 + 1) dif x$
+$
+  u = x^3, "   " (dif u)/(dif x) = 3x^2, "   " dif x = 1/(3x^2) dif u\
+  integral_0^1 x^2/(u^2 + 1) 1/(3x^2) dif u = integral_0^1 1/(3(u^2 + 1)) dif u = 1/3 [arctan(u)]_0^1 = 1/3 arctan(1)
+$
+
+#pagebreak()
+=== easy
+$integral_(pi/3)^(pi/2) (sin(2x) e^(cos^2(x)))/(e^(cos(2x) + 1) + e) dif x$
+$
+  integral_(pi/3)^(pi/2) (sin(2x) e^(cos^2(x)))/(e^(2 cos^2(x)) + e) dif x\
+  u = cos^2(x), "   " (dif u)/(dif x) = -sin(2x), "   " dif x = - 1/(sin(2x)) dif u\
+  integral_0^(1/4) (e^u)/(e^(2u) + e) dif u\
+  v = e^u, "   " (dif v)/(dif u) = e^u, "   " dif u = 1/e^u dif v\
+  integral_1^(e^(1/4)) 1/(v^2 + e) dif v = [1/sqrt(e) arctan(v/(sqrt(e)))]_1^(e^(1/4)) = 1/sqrt(e) (arctan(e^(-1/4)) - arctan(e^(-1/2)))
+$
+
+#pagebreak()
+= 2026 3rd May
+== derivative
+=== easy
+Let $p(x)$ be a real polynomial of least degree which has a local maximum at $x = 1$ and a local minimum at $x = 3$. If $p(1) = 6$ and $p(3) = 2$, find $p'(0)$
+$
+  p'(x) = k(x - 1)(x - 3) = k (x^2 - 4x + 3)\
+  p(x) = integral k (x^2 - 4x + 3) dif x = k(x^3/3 - 2x^2 + 3x) + C\
+$
+$p(3) = 2$:
+$
+  k(9 - 18 + 9) + C = 2 ==> C = 2
+$
+$p(1) = 6$:
+$
+  k(1/3 - 2 + 3) + C = 6\
+  4/3 k = 4 ==> k = 3\
+  p'(x) = 3x^2 - 12x + 9 ==> p(0) = 9
+$
+
+=== medium
+Let $f(x) = sqrt(e^(2x) + sqrt(e^(2x) + sqrt(e^(2x) + dots)))$, find $f'(ln(sin(60 degree)))$
+$
+  y = sqrt(e^(2x) + sqrt(e^(2x) + sqrt(e^(2x) + dots))) ==> y = sqrt(e^(2x) + y)\
+  y^2 = e^(2x) + y\
+  y^2 - y - e^(2x) = 0\
+  y = (1 plus.minus sqrt(1 + 4e^(2x)))/(2) ==> y = 1/2 + 1/2 sqrt(1 + 4e^(2x)) = f(x)\
+  f'(x) = (2e^(2x))/(sqrt(1 + 4e^(2x)))\
+  f'(ln(sin(60 degree))) = (2(3/4))/(sqrt(1 + 4(3/4))) = (3/2)/2 = 3/4
+$
+
+== integral
+=== beginner
+$integral_0^1 x dot 2^x^2 dif x$
+$
+  u = x^2, "   " (dif u)/(dif x) = 2x, "   " dif x = 1/(2x) dif u\
+  1/2 integral_0^1 2^u dif u = 1/2[2^u/(ln(2))]_0^1 = 1/2(2/(ln(2)) - 1/(ln(2))) = 1/(2 ln(2))
+$
+
+#pagebreak()
+=== easy
+$integral_(-1)^1 (arccos(x))/(1 + x^2) dif x$
+$
+  I = integral_(-1)^1 (arccos(- 1 + 1 - x))/(1 + (-1 + 1 - x)^2) dif x = integral_(-1)^1 (arccos(-x))/(1 + (-x)^2) dif x = integral_(-1)^1 (pi - arccos(x))/(1 + x^2) dif x\
+  2I = integral_(-1)^1 (arccos(x))/(1 + x^2) dif x + integral_(-1)^1 (pi - arccos(x))/(1 + x^2) dif x = integral_(-1)^1 pi/(1 + x^2) = pi [arctan(x)]_(-1)^1 = pi(pi/4 + pi/4) ==> I = pi^2/4
+$
+
+#pagebreak()
+= 2026 4th May
+== derivative
+=== easy
+The largest rectangle that fits inside the parabola $y = x^2$ below the line $y = a$ has an area of $4$. Find the value of $a$.
+$
+  A(x) = 2x(a - x^2) = 2x a - 2x^3\
+  A'(x) = 2a - 6x^2\
+  2a - 6x^2 = 0 ==> x = sqrt(a/3)\
+  A_"max" = 2(sqrt(a/3)(a - a/3)) = (4a)/3 sqrt(a/3) = 4\
+  a/3 sqrt(a/3) = 1 ==> (a/3)^(3/2) = 1 ==> a = 3
+$
+
+=== medium
+Let $f(x) = ln(sqrt(x + sqrt(ln(x/e) + 1)))$, find $f'(e)$
+$
+  f(x) = ln((x + sqrt(ln(x/e) + 1))^(1/2)) = 1/2 ln(x + sqrt(ln(x) - ln(e) + 1)) = 1/2 ln(x + sqrt(ln(x) - 1 + 1)) = 1/2 ln(x + sqrt(ln(x)))\
+  f'(x) = 1/2 dot 1/(x + sqrt(ln(x))) dot (1 + 1/(2sqrt(ln(x))) dot 1/x)\
+  f'(e) = 1/(2(e + sqrt(ln(e)))) (1 + 1/(2e sqrt(ln(e)))) = 1/(2(e + 1)) (1 + 1/(2e)) = 1/(2(e + 1)) ((2e + 1)/(2e)) = (2e + 1)/(4e(e + 1))
+$
+
+== integral
+=== beginner
+$integral_0^(pi/4) (cos(2x))/(cos^2(x)) dif x$
+$
+  integral_0^(pi/4) cos(2x)/cos^2(x) dif x = integral_0^(pi/4) (2 cos^2(x) - 1)/cos^2(x) dif x = integral_0^(pi/4) (2 - sec^2(x)) dif x\
+  = [2x - tan(x)]_0^(pi/4) = (2(pi/4) - tan(pi/4)) - (2(0) - tan(0)) = pi/2 - 1
+$
+
+#pagebreak()
+=== easy
+$integral_0^(pi/100) (3450 sin(5^2 x) tan(4^2 x))/(cot(3^2 x) cos(3^2 x + 4^2 x)) dif x$
+$
+  integral_0^(pi/100) (3450 sin(25x) tan(16x))/(cot(9x) cos(25x)) dif x = 3450 integral_0^(pi/100) tan(25x) tan(16x) tan(9x) dif x\
+  tan(25x) = tan(16x + 9x) = (tan(16x) + tan(9x))/(1 - tan(16x)tan(9x)) ==> tan(25x)tan(16x)tan(9x) = tan(25x) - tan(16x) - tan(9x)\
+  3450 integral_0^(pi/100) (tan(25x) - tan(16x) - tan(9x)) dif x = 3450[-1/25 ln(cos(25x)) + 1/16 ln(cos(16x)) + 1/9 ln(cos(9x))]_0^(pi/100)\
+  = 3450(1/50 ln(2) + 1/16 ln(cos((4pi)/25)) + 1/9 ln(cos((9pi)/100))) = 69ln(2) + 1725/8 ln(cos((4pi)/25)) + 1150/3 ln(cos((9pi)/100))
+$
+
+#pagebreak()
+= 2026 5th May
+== derivative
+=== easy
+Let $f(x) = ln(sqrt(1 + x^2) + x) + ln(sqrt(1 + x^2) - x)$, evaluate $f'(2)$
+$
+  f(x) = ln((sqrt(1 + x^2) + x)(sqrt(1 + x^2) - x)) = ln(1 + x^2 - x^2) = ln(1)\
+  f'(x) = 0/1 = 0
+$
+
+=== medium
+Let $f(x) = (5x^(ln(x)) - e^(sin^2(x)))/(3x e^(2x))$, find $f'(0.77)$
+$
+  f'(x) = (10ln(x)x^(ln(x)) - x sin(2x)e^(sin^2(x)) - (1+2x)(5x^(ln(x)) - e^(sin^2(x))))/(3x^2 e^(2x))\
+  f'(0.77) approx -1.63
+$
+
+== integral
+=== beginner
+$integral_0^1 (1 - x^4)/(1 - x) dif x$
+$
+  integral_0^1 ((1 - x)(1 + x + x^2 + x^3))/(1 - x) dif x = integral_0^1 1 + x + x^2 + x^3 dif x = [x + x^2/2 + x^3/3 + x^4/4]_0^1 = 1 + 1/2 + 1/3 + 1/4 =
+$
+
+=== easy
+$integral_1^2 1/(sqrt(2x - x^2)) dif x$
+$
+  integral_1^2 1/(sqrt(1 - (x - 1)^2)) dif x\
+  u = x - 1, "   " (dif u)/(dif x) = 1, "   " dif x = 1 dif u\
+  integral_0^1 1/(sqrt(1 - u^2)) = [arcsin(u)]_0^1 =
+$
+
+#pagebreak()
+= 2026 6th May
+== derivative
+=== easy
+A boat is pulled into a dock by a rope attached to the bow of the boat and passing through a pulley on the dock that is $3$ meters higher than the bow. If the rope is pulled in at a rate of $1$ meter per second, how fast is the boat approaching the dock when it is $4$ meters from the dock?
+$
+  x^2 + y^2 = z^2\
+  x^2 + 3^2 = z^2\
+  2x (dif x)/(dif t) = 2z (dif z)/(dif t)\
+  x (dif x)/(dif t) = z (dif z)/(dif t)\
+  4^2 + 3^2 = z^2 ==> z = 5\
+  4 (dif x)/(dif t) = -5\
+  (dif x)/(dif t) = -5/4
+$
+
+=== medium
+Let $f(x) = ln(ln(ln(ln(ln(dots)))))$, find $f'(e)$
+$
+  y = ln(y) ==> y = 1
+$
+
+== integral
+=== beginner
+$integral_0^(pi/4) (1 + tan(x))^2 dif x$
+$
+  integral_0^(pi/4) (1 + tan(x))^2 dif x = integral_0^(pi/4) (1 + 2tan(x) + tan^2(x)) dif x = integral_0^(pi/4) (sec^2(x) + 2tan(x)) dif x\
+  = [tan(x) - 2ln(cos(x))]_0^(pi/4) = (tan(pi/4) - 2ln(cos(pi/4))) - (tan(0) - 2ln(cos(0)))\
+  = 1 - 2ln(1/sqrt(2)) - (0 - 2ln(1)) = 1 - 2ln(2^(-1/2)) = 1 + ln(2)
+$
+
+#pagebreak()
+=== easy
+$integral_1^3 (ln(arctan(x)) - (arctan(x))^2)/(2(x^2 + 1) arctan(x)) dif x$
+$
+  u = arctan(x), "   " (dif u)/(dif x) = 1/(1 + x^2), "   " dif x = (1 + x^2) dif u\
+  x = 1 ==> u = pi/4, "   " x = 3 ==> u = arctan(3)\
+  integral_1^3 (ln(arctan(x)) - (arctan(x))^2)/(2(x^2 + 1) arctan(x)) dif x = integral_(pi/4)^(arctan(3)) (ln(u) - u^2)/(2u) dif u\
+  = 1/2 integral_(pi/4)^(arctan(3)) ln(u)/u dif u - 1/2 integral_(pi/4)^(arctan(3)) u dif u\
+  = 1/2 [ (ln(u))^2/2 ]_(pi/4)^(arctan(3)) - 1/2 [ u^2/2 ]_(pi/4)^(arctan(3)) = 1/4 [ (ln(u))^2 - u^2 ]_(pi/4)^(arctan(3))\
+  = 1/4 ( (ln(arctan(3)))^2 - (arctan(3))^2 - ( (ln(pi/4))^2 - (pi/4)^2 ) )\
+  = 1/4 ( (ln(arctan(3)))^2 - (arctan(3))^2 - (ln(pi/4))^2 + pi^2/16 )
+$
+
+#pagebreak()
+= 2026 7th May
+== derivative
+=== easy
+Let $f(x) = ln(e^x dot sqrt(1 + x^2)) - 1/2 ln(1 + x^2)$, evaluate $f'(1)$
+$
+  f(x) = ln(e^x) + ln((1 + x^2)^(1/2)) - 1/2 ln(1 + x^2) = x + 1/2 ln(1 + x^2) - 1/2 ln(1 + x^2) = x\
+  f'(x) = 1 ==> f'(1) = 1
+$
+
+=== medium
+Let $f(x) = arctan((sqrt(x) - sqrt(2))/(1 + sqrt(2x))) + ln(sqrt(x) + sqrt(2))$, find $f'(2)$
+$
+  arctan((sqrt(x) - sqrt(2))/(1 + sqrt(2x))) = arctan((sqrt(x) - sqrt(2))/(1 + sqrt(x)sqrt(2))) = arctan(sqrt(x)) - arctan(sqrt(2))\
+  f(x) = arctan(sqrt(x)) - arctan(sqrt(2)) + ln(sqrt(x) + sqrt(2))\
+  f'(x) = 1/(1 + (sqrt(x))^2) dot 1/(2sqrt(x)) - 0 + 1/(sqrt(x) + sqrt(2)) dot 1/(2sqrt(x))\
+  f'(x) = 1/(2sqrt(x)(1 + x)) + 1/(2sqrt(x)(sqrt(x) + sqrt(2)))\
+  f'(2) = 1/(2sqrt(2)(1 + 2)) + 1/(2sqrt(2)(sqrt(2) + sqrt(2))) = 1/(6sqrt(2)) + 1/(2sqrt(2)(2sqrt(2)))\
+  f'(2) = sqrt(2)/12 + 1/8 = (2sqrt(2) + 3)/24
+$
+
+== integral
+=== beginner
+$integral_0^(pi/4) (sin(x) + cos(x)) e^(sin(x) - cos(x)) dif x$
+$
+  u = sin(x) - cos(x), "   " (dif u)/(dif x) = cos(x) + sin(x), "   " dif x = 1/(cos(x) + sin(x)) dif u\
+  integral_(-1)^0 e^u dif u = [e^u]^0_(-1) = 1 - 1/e
+$
+
+#pagebreak()
+=== easy
+$integral_(-1)^1 2x^5 sqrt(2 - 2x^3) dif x$
+$
+  u = 2 - 2x^3, "   " (dif u)/(dif x) = -6x^2, "   " dif x = -1/(6x^2) dif u, "   " x^3 = (2 - u)/2\
+  - integral_4^0 x^3/3 sqrt(u) dif u = integral_0^4 ((2 - u)/2)/3 sqrt(u) dif u = 1/6 integral_0^4 sqrt(u)(2 - u) dif u = 1/6 (2 integral_0^4 u^(1/2) dif u - integral_0^4 u^(3/2) dif u)\
+  = 1/6 [ 2(u^(3/2)/(3/2)) - u^(5/2)/(5/2) ]_0^4 = 1/6 [ 4/3 u^(3/2) - 2/5 u^(5/2) ]_0^4\
+  = 1/6 ( 4/3(4)^(3/2) - 2/5(4)^(5/2) ) = 1/6 ( 4/3(8) - 2/5(32) ) = 1/6 ( 32/3 - 64/5 ) = 1/6 ( 160/15 - 192/15 )\
+  = 1/6 ( -32/15 ) = -32/90 = -16/45
+$
+
+#pagebreak()
+= 2026 8th May
+== derivative
+=== easy
+Let $f(x) = ln(sqrt(x^2 + ln(e^x)))$, find $f'(1)$
+$
+  f(x) = ln(sqrt(x^2 + ln(e^x))) = ln(sqrt(x^2 + x)) = ln((x^2 + x)^(1/2)) = 1/2 ln(x^2 + x)\
+  f'(x) = 1/2 dot 1/(x^2 + x) dot dif/(dif x)(x^2 + x) = 1/2 dot 1/(x^2 + x) dot (2x + 1) = (2x + 1)/(2(x^2 + x))\
+  f'(1) = (2(1) + 1)/(2(1^2 + 1)) = 3/(2(2)) = 3/4
+$
+
+=== medium
+Let $y = (sin(x))^(tan(x))$, find $y'$ at $x = pi/4$
+$
+  ln(y) = ln((sin(x))^(tan(x)))\
+  ln(y) = tan(x) ln(sin(x))\
+  y'/y = sec^2(x) ln(sin(x)) + tan(x) cos(x)/(sin(x)) = sec^2(x) ln(sin(x)) + 1\
+  y' = (sec^2(x) ln(sin(x)) + 1)((sin(x))^(tan(x))) ==>_(x = pi/4) (2 ln(1/sqrt(2) + 1))(1/sqrt(2)) = 1/(sqrt(2)) (1 - ln(2))
+$
+
+== integral
+=== beginner
+$integral_0^(pi/2) (sin(2x))/((1 + cos^2(x))^2) dif x$
+$
+  u = 1 + cos^2(x), "   " (dif u)/(dif x) = -2cos(x)sin(x) = -sin(2x), "   " dif x = -1/(sin(2x)) dif u\
+  integral_1^2 1/u^2 dif u = [(u^(-1))/(-1)]_1^2 = [-1/u]_1^2 = -1/2 + 1 = 1/2
+$
+
+#pagebreak()
+=== easy
+$integral_0^(pi/24) sin^5(12x) cos^4(12x) dif x$
+$
+  u = 12x, "   " (dif u)/(dif x) = 12, "   " dif x = 1/12 dif u\
+  1/12 integral_0^(pi/2) sin^5(u) cos^4(u) dif u = 1/12 integral_0^(pi/2) (1 - cos^2(u))^2 cos^4(u) sin(u) dif u\
+  v = cos(u), "   " (dif v)/(dif u) = -sin(v), "   " dif u = -1/(sin(v)) dif v\
+  1/12 integral_0^1 (1 - v^2)^2 v^4 dif v = 1/12 integral_0^1 v^4 - 2v^6 + v^8 dif v = 1/12[v^5/5 - 2v^7/7 + v^8/8]_0^1 = 1/12(1/5 - 2/7 + 1/8) = 2/945
+$
+
+#pagebreak()
+= 2026 9th May
+== derivative
+=== easy
+Let $f(x) = e^(e^x + e^(-x))$, find $f'(0)$
+$
+  f'(x) = e^(e^x + e^(-x)) dot e^x - e^(-x)\
+  f'(0) = e^(1 + 1) dot 1 - 1 = 0
+$
+
+=== medium
+Let $f:[1, oo) arrow [2, oo)$ be a differentiable function such that $f(1) = 2$. If $6 integral_1^x f(t) dif t = 3x f(x) - x^3 - 5$ for all $x >= 1$, find $f(2)$
+$
+  6 integral_1^x f(t) dif t = 3x f(x) - x^3 - 5\
+  dif/(dif x) (6 integral_1^x f(t) dif t) = dif/(dif x) (3x f(x) - x^3 - 5)\
+  6f(x) = 3f(x) + 3x f'(x) - 3x^2 ==> 3f(x) = 3x f'(x) - 3x^2 ==> x f'(x) - f(x) = x^2\
+  f'(x) - 1/x f(x) = x\
+  I(x) = e^(integral -1/x dif x) = e^(-ln(x)) = 1/x\
+  1/x f'(x) - 1/x^2 f(x) = 1 ==> dif/(dif x)(1/x f(x)) = 1\
+  1/x f(x) = integral 1 dif x = x + C ==> f(x) = x^2 + C x\
+  f(1) = 2 ==> 1^2 + C(1) = 2 ==> C = 1\
+  f(x) = x^2 + x ==> f(2) = 2^2 + 2 = 6
+$
+
+== integral
+=== beginner
+$integral_1^(e^(pi/2)) (sin(ln(x)))/x dif x$
+$
+  u = ln(x), "   " (dif u)/(dif x) = 1/x, "   " dif x = x dif u\
+  integral_0^(pi/2) sin(u) dif u = [-cos(u)]_0^(pi/2) = 0 + 1 = 1
+$
+
+#pagebreak()
+=== easy
+$integral_0^oo (x arctan(x))/((1 + x^2)^2) dif x$
+$
+  u = arctan(x), "   " (dif u)/(dif x) = 1/(1 + x^2), "   " dif x = 1 + x^2 dif u, "   " x = tan(u)\
+  integral_0^(pi/2) (tan(u) u)/(1 + tan^2(u)) = integral_0^(pi/2) (tan(u) u)/(sec^2(u)) = integral_0^(pi/2) u((sin(u))/(cos(u))) cos^2(u) dif u = integral_0^(pi/2) u sin(u)cos(u) dif u = 1/2 integral_0^(pi/2) u sin(2u) dif u\
+  #table(
+    columns: 3,
+    [], [$D$], [$I$],
+    [$+$], [$u$], [$sin(2u)$],
+    [$-$], [$1$], [$-cos(2u)/2$],
+    [$+$], [$0$], [$-sin(2u)/4$],
+  )\
+  I = 1/2[-(cos(2u))/2 u + (sin(2u))/4]_0^(pi/2) = 1/2 pi/4 = pi/8
+$
+
+#pagebreak()
+= 2026 10th May
+== derivative
+=== easy
+A spherical balloon is deflating at a rate of $72 " cm"^3$ per second. What is the rate at which its radius is changing, in cm per minute when its diameter is $36$ cm?
+$
+  V = 4/3 pi r^3, "   " D = 36 ==> r = 18\
+  (dif V)/(dif t) = 4 pi r^2 (dif r)/(dif t)\
+  "Given " (dif V)/(dif t) = -72 ==> -72 = 4 pi (18)^2 (dif r)/(dif t) ==> -72 = 1296 pi (dif r)/(dif t)\
+  (dif r)/(dif t) = -72/(1296 pi) = -1/(18 pi) " cm/s"\
+  "Convert to min: " (dif r)/(dif t) = -1/(18 pi) dot 60 = -60/(18 pi) = -10/(3 pi) " cm/min" approx -1.06 " cm/min"
+$
+
+=== medium
+Let $y$ be defined implicitly by:
+$
+  x e^(x y) + ln(1 + x y) = y^2 + x
+$
+find $(dif y)/(dif x)$ at $(-1, 3)$
+$
+  x e^(x y) + ln(1 + x y) = y^2 + x\
+  dif/(dif x) (x e^(x y) + ln(1 + x y)) = dif/(dif x) (y^2 + x)\
+  e^(x y) + x y e^(x y) + x^2 e^(x y) (dif y)/(dif x) + y/(1 + x y) + x/(1 + x y) (dif y)/(dif x) = 2y (dif y)/(dif x) + 1\
+  (x^2 e^(x y) + x/(1 + x y) - 2y) (dif y)/(dif x) = 1 - e^(x y)(1 + x y) - y/(1 + x y)\
+  (dif y)/(dif x) = (1 + x y - e^(x y)(1 + x y)^2 - y)/(x^2 e^(x y)(1 + x y) + x - 2y(1 + x y))\
+  "Evaluating at " (-1, 3) ==> x y = -3, "   " 1 + x y = -2\
+  (dif y)/(dif x) = (1 - 3 - e^(-3)(-2)^2 - 3)/((-1)^2 e^(-3)(-2) + (-1) - 2(3)(-2)) = (-5 - 4e^(-3))/(11 - 2e^(-3)) = (5e^3 + 4)/(2 - 11e^3) approx -0.48
+$
+
+#pagebreak()
+== integral
+=== beginner
+$integral_0^(ln(2)) (e^x + e^(-x))^2 dif x$
+$
+  (e^x + e^(-x))^2 = (e^x)^2 + 2(e^x)(e^(-x)) + (e^(-x))^2 = e^(2x) + 2 + e^(-2x)\
+  integral_0^(ln(2)) (e^x + e^(-x))^2 dif x = integral_0^(ln(2)) (e^(2x) + 2 + e^(-2x)) dif x\
+  = [ 1/2 e^(2x) + 2x - 1/2 e^(-2x) ]_0^(ln(2)) = (1/2 e^(2ln(2)) + 2ln(2) - 1/2 e^(-2ln(2))) - (1/2 e^0 + 0 - 1/2 e^0)\
+  = (1/2(4) + 2ln(2) - 1/2(1/4)) - (1/2 - 1/2) = 2 + 2ln(2) - 1/8 = 15/8 + 2ln(2)
+$
+
+=== easy
+$integral_0^1 x^2/((1 + x^2)^2) dif x$
+$
+  x = tan(theta), "   " dif x = sec^2(theta) dif theta, "   " x = 0 ==> theta = 0, "   " x = 1 ==> theta = pi/4\
+  integral_0^1 x^2/(1 + x^2)^2 dif x = integral_0^(pi/4) tan^2(theta)/(1 + tan^2(theta))^2 sec^2(theta) dif theta = integral_0^(pi/4) tan^2(theta)/sec^4(theta) sec^2(theta) dif theta\
+  = integral_0^(pi/4) tan^2(theta)/sec^2(theta) dif theta = integral_0^(pi/4) (sin^2(theta)/cos^2(theta)) cos^2(theta) dif theta = integral_0^(pi/4) sin^2(theta) dif theta\
+  = 1/2 integral_0^(pi/4) (1 - cos(2theta)) dif theta = 1/2 [ theta - 1/2 sin(2theta) ]_0^(pi/4)\
+  = 1/2 ( (pi/4 - 1/2 sin(pi/2)) - (0 - 0) ) = 1/2 (pi/4 - 1/2) = pi/8 - 1/4 = (pi - 2)/8
+$
+
+#pagebreak()
+= 2026 11th May
+== derivative
+=== easy
+Let $f(x) = sin(2x) cos(2x)$, find $f''(pi)$
+$
+  f(x) = sin(2x)cos(2x) = 1/2 sin(4x)\
+  f'(x) = 1/2 dot 4cos(4x) = 2cos(4x)\
+  f''(x) = 2 dot (-4sin(4x)) = -8sin(4x)\
+  f''(pi) = -8sin(4pi) = -8(0) = 0
+$
+
+=== medium
+Let $f(x) = (ln(x^2 + 3x)e^(tan(x)))/(x^3 + 1)$, find $f'(4)$
+$
+  f(x) = (ln(x^2 + 3x) e^(tan(x)))/(x^3 + 1)\
+  f'(x) = (((2x + 3)/(x^2 + 3x) + sec^2(x) ln(x^2 + 3x)) e^(tan(x)) (x^3 + 1) - (ln(x^2 + 3x) e^(tan(x)))(3x^2))/(x^3 + 1)^2\
+  "Evaluating at " x = 4 ==> x^2 + 3x = 28, "  " x^3 + 1 = 65\
+  f'(4) = (65(11/28 + sec^2(4) ln(28)) e^(tan(4)) - 48 ln(28) e^(tan(4)))/4225\
+  f'(4) = (e^(tan(4)) (715/28 + (65 sec^2(4) - 48) ln(28)))/4225 approx 0.281
+$
+
+== integral
+=== beginner
+$integral_0^(pi/4) (tan(x) + tan^3(x)) e^(tan^2(x)) dif x$
+$
+  integral_0^(pi/4) (tan(x) + tan^3(x)) e^(tan^2(x)) dif x = integral_0^(pi/4) tan(x)(1 + tan^2(x)) e^(tan^2(x)) dif x = integral_0^(pi/4) tan(x) sec^2(x) e^(tan^2(x)) dif x\
+  u = tan^2(x), "   " dif u = 2tan(x)sec^2(x) dif x, "   " 1/2 dif u = tan(x)sec^2(x) dif x\
+  x = 0 ==> u = 0, "   " x = pi/4 ==> u = 1\
+  1/2 integral_0^1 e^u dif u = 1/2 [ e^u ]_0^1 = 1/2 (e^1 - e^0) = (e - 1)/2
+$
+
+#pagebreak()
+=== easy
+$integral_1^2 (ln(x) - ln(x) sin^2(x) - (ln(x))/4 sin^2(2x))/(cos^2(x)(1 - sin^2(x))) dif x$
+$
+  "Numerator" = ln(x) - ln(x)sin^2(x) - ln(x)/4 sin^2(2x) = ln(x)(1 - sin^2(x) - 1/4 (4sin^2(x)cos^2(x)))\
+  = ln(x)(cos^2(x) - sin^2(x)cos^2(x)) = ln(x)cos^2(x)(1 - sin^2(x)) = ln(x)cos^4(x)\
+  "Denominator" = cos^2(x)(1 - sin^2(x)) = cos^4(x)\
+  integral_1^2 (ln(x)cos^4(x))/cos^4(x) dif x = integral_1^2 ln(x) dif x\
+  = [ x ln(x) - x ]_1^2 = (2ln(2) - 2) - (1 ln(1) - 1) = 2ln(2) - 2 - (0 - 1) = 2ln(2) - 1
+$
+
+#pagebreak()
+= 2026 December 1st
+== differential
+=== easy
+$
+  3f'(x) + (f(x))^2 = f(x) "     " f(0) = 5 "     " f(pi/4) = 1 - n/(5e^(pi slash 12) + n)\
+  f'(x) = (f(x) - f(x)^2)/3\
+  (dif y)/(dif x) = (y - y^2)/3\
+  1/(y - y^2) dif y = 1/3 dif x\
+  integral 1/(y - y^2) dif y = integral 1/(y(1 - y)) dif y\
+  A/y + B/(1 - y) = 1 ==> A - A y + B y = 1 ==> A(1 - y) + B y ==> B = 1 "  " A = 1\
+  integral 1/y dif y + integral 1/(1 - y) dif y = ln abs(y) - ln abs(1 - y) = ln abs(y/(1 - y))\
+  1/3 integral 1 dif x = x/3 + C\
+  ln abs(y/(1 - y)) = x/3 + C\
+  y/(1 - y) = e^(x/3) dot C ==>^(f(0) = 5) - 5/4 = e^(0/3) dot C ==>-5/4 = C\
+  y = (-5/4 e^(x/3))(1- y) = -5/4 e^(x/3) - (-5/4 y e^(x/3))\
+  y(-5/4 y e^(x/3)) = -5/4 e^(x/3)\
+  y(1 - 5/4 e^(x/3)) = -5/4 e^(x/3)\
+  y = (-5/4 e^(x/3))/(1 -5/4 e^(x/3)) = (-5/4 e^(x/3))/((4 - 5)/4 e^(x/3)) = (- 5 e^(x/3))/(4 - 5 e^(x/3)) = (5 e^(x/3))/(5 e^(x/3) - 4) = f(x)\
+  f(pi/4) = (5 e^(pi slash 12))/(5 e^(pi slash 12) - 4) = 1 - n/(5e^(pi slash 12) + n) = (5e^(pi slash 12) + n)/(5e^(pi slash 12) + n) - n/(5e^(pi slash 12) + n) = (5 e^(pi slash 12))/(5e^(pi slash 12) + n) ==> n = -4
+$
+
+#pagebreak()
+== integral
+=== beginner
+$
+  integral_0^(pi/2) sin(x) cos^4(x) dif x\
+  u = cos(x), "   " u' = - sin(x), "   " (dif u)/(dif x) = - sin(x) ==> dif x = - 1/sin(x) dif u\
+  - integral_1^(0) u^4 dif u = - [u^5/5]_1^0 = -[0 - 1/5] = 1/5
+$
+
+#pagebreak()
+= 2026 December 2nd
+== differential
+=== easy
 
 == integral
 === beginner
 
 === easy
+
+== derivative
+=== easy
+
+=== medium
+
